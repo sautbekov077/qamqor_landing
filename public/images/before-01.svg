@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#252D33"/>
+      <stop offset="1" stop-color="#151A1E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g stroke="#FFFFFF" stroke-opacity=".035" stroke-width="1">
+    <path d="M0 120H800M0 240H800M0 360H800M0 480H800"/>
+    <path d="M120 0V600M280 0V600M440 0V600M600 0V600M760 0V600"/>
+  </g>
+  <ellipse cx="400" cy="478" rx="310" ry="24" fill="#0E1012" opacity=".7"/>
+
+  <g>
+  <!-- Кузов -->
+  <path d="M150 405Q150 365 200 353L275 336Q310 280 375 274L485 274Q550 280 585 336L660 353Q710 365 710 405L710 433Q710 448 693 448L662 448Q659 408 617 408Q575 408 572 448L288 448Q285 408 243 408Q201 408 198 448L167 448Q150 448 150 433Z" fill="#9AA7B1"/>
+  <!-- Стекло -->
+  <path d="M292 334Q322 292 377 286L425 286L425 334Z" fill="#111A20" opacity=".9"/>
+  <path d="M440 286L485 286Q540 292 570 334L440 334Z" fill="#111A20" opacity=".9"/>
+  <!-- Линия двери и ручка -->
+  <path d="M432 292V430" stroke="#10161A" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M398 350h22" stroke="#14171A" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  <!-- Светотехника -->
+  <path d="M672 372 704 382 700 396 668 392Z" fill="#F4F6F8" opacity=".8"/>
+  <path d="M150 380 182 376 184 392 152 398Z" fill="#A85D5D" opacity=".75"/>
+  <!-- Колеса -->
+  <g fill="#12181C" stroke="#3A454D" stroke-width="4">
+    <circle cx="243" cy="448" r="54"/>
+    <circle cx="617" cy="448" r="54"/>
+  </g>
+  <g fill="#2C333A">
+    <circle cx="243" cy="448" r="26"/>
+    <circle cx="617" cy="448" r="26"/>
+  </g>
+  <g fill="#94A3B8">
+    <circle cx="243" cy="448" r="9"/>
+    <circle cx="617" cy="448" r="9"/>
+  </g>
+
+  <path d="M154 362 186 350 208 364 204 390 172 394 152 380Z" fill="#10161A" opacity=".78"/>
+    <path d="M160 368 196 382M170 358 202 372M164 378 188 390" stroke="#E2E8F0" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Подписи и пояснение «замените на реальное фото» рендерятся в UI,
+       чтобы не дублироваться поверх интерфейсного слайдера -->
+</svg>
